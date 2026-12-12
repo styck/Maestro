@@ -627,7 +627,7 @@ def test_expected_take_guard_dispatches_matching_reviewed_take_once(
 
     assert result == {"job_id": "rerun-job"}
     assert dispatched == [(
-        str(tmp_path), pid, 0, "A red kite crosses the garden at dusk.",
+        str(tmp_path), pid, 0, "A red kite crosses the garden at dusk.", None,
     )]
     assert pid not in director_pipeline_module._pipeline_operations
 
